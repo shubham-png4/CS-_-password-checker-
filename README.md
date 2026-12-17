@@ -4,7 +4,7 @@ A beginner-friendly Cyber Security Awareness web project. It evaluates a passwor
 
 ## Run the project
 1. Extract this folder.
-2. Open `index.html` in any modern web browser.
+2. Open `index.html` in any modern web browser.https://sage-biscuit-3525f3.netlify.app (live link)
 3. Type a sample password and observe the strength meter and checklist.
 4. Use the Show/Hide button to reveal or conceal the typed value.
 
