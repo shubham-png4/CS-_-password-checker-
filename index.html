@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Password Strength Checker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+  <div class="brand"><span class="shield">◆</span> CYBER SAFE</div>
+  <h1>Password Strength Checker</h1>
+  <p class="intro">Check how secure your password is. Your password is checked locally in this browser and is not sent to a server.</p>
+  <label for="password">Enter a password</label>
+  <div class="input-wrap">
+    <input id="password" type="password" placeholder="Type a password..." autocomplete="off">
+    <button id="toggle" type="button" aria-label="Show password">Show</button>
+  </div>
+  <div class="meter"><div id="meterFill"></div></div>
+  <div class="status"><strong id="strength">Not checked</strong><span id="score">0 / 5</span></div>
+  <p id="feedback" class="feedback">Start typing to see your password strength.</p>
+  <h2>Security checklist</h2>
+  <ul class="checks">
+    <li id="length">At least 12 characters</li>
+    <li id="lower">Contains a lowercase letter</li>
+    <li id="upper">Contains an uppercase letter</li>
+    <li id="number">Contains a number</li>
+    <li id="special">Contains a special character</li>
+  </ul>
+  <div class="tip"><strong>Safety tip:</strong> Use a unique password for every account. Never share your password.</div>
+  <footer>Educational demo · Runs locally in your browser</footer>
+</main>
+<script src="script.js"></script>
+</body></html>
